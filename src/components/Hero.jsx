@@ -31,10 +31,9 @@ export default function Hero() {
 
           <p className="hero-bio reveal reveal-delay-3">
             Building <strong>secure, high-performance distributed systems</strong> across
-            EU healthcare research, fintech, and e-commerce. Currently leading backend
-            platform development for an active{' '}
-            <span style={{ color: 'var(--green)' }}>EU federated learning project (FLUTE)</span>,
-            with successfully delivered infrastructure for TRUMPET.
+            EU healthcare research, fintech, and e-commerce. Built backend services for{' '}
+            <span style={{ color: 'var(--green)' }}>FLUTE and TRUMPET</span>, two Horizon Europe
+            federated learning projects that keep patient data inside hospitals.
           </p>
 
           <div className="hero-ctas reveal reveal-delay-4">
