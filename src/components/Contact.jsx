@@ -96,7 +96,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section-divider">
       <div className="section-header reveal">
-        <span className="section-num">05.</span>
+        <span className="section-num">06.</span>
         <h2 className="section-title">Get In Touch</h2>
         <div className="section-line" />
       </div>

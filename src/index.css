@@ -962,3 +962,56 @@ footer {
   .contact-heading { font-size: 22px; }
   .form-input, .form-textarea { font-size: 12px; padding: 10px 12px; }
 }
+/* ─── CERTIFICATIONS ─────────────────────────── */
+.cert-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.cert-filter {
+  font-family: var(--font-mono); font-size: 11px; color: var(--text-dim);
+  background: transparent; border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 7px 14px; cursor: pointer; transition: all var(--transition);
+}
+.cert-filter:hover { color: var(--green); border-color: var(--border-mid); }
+.cert-filter.active { color: var(--green); border-color: var(--border-mid); background: var(--green-faint); }
+.cert-filter-count { color: var(--text-faint); margin-left: 4px; }
+.cert-filter.active .cert-filter-count { color: var(--green-dim); }
+
+.cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cert-card {
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px;
+  padding: 20px; text-decoration: none; color: inherit;
+  transition: all var(--transition); position: relative; overflow: hidden;
+}
+.cert-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--green), transparent); opacity: 0; transition: opacity var(--transition);
+}
+.cert-card:hover { border-color: var(--border-mid); transform: translateY(-3px); box-shadow: 0 16px 48px rgba(0,0,0,0.45); }
+.cert-card:hover::before { opacity: 1; }
+
+.cert-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.cert-issuer-badge {
+  min-width: 40px; height: 40px; padding: 0 8px; display: grid; place-items: center;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--green);
+  background: var(--green-faint); border: 1px solid var(--border-mid); border-radius: var(--radius);
+}
+.cert-kind {
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 4px 9px; border-radius: 3px; border: 1px solid;
+}
+.cert-kind.cert   { color: var(--green); border-color: var(--border-mid); background: var(--green-faint); }
+.cert-kind.course { color: #60a5fa; border-color: rgba(96,165,250,0.25); background: rgba(96,165,250,0.07); }
+
+.cert-name { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--text); line-height: 1.35; letter-spacing: -0.2px; }
+.cert-meta { font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); }
+.cert-dot  { color: var(--green-muted); margin: 0 4px; }
+.cert-skills { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; align-content: flex-start; }
+.cert-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid var(--border); padding-top: 12px; margin-top: 4px;
+  font-family: var(--font-mono); font-size: 10px;
+}
+.cert-id { color: var(--text-faint); }
+.cert-verify { color: var(--green); }
+
+@media (max-width: 1024px) { .cert-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px)  { .cert-grid { grid-template-columns: 1fr; } }

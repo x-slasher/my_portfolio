@@ -292,3 +292,30 @@ export const skills = {
     'pytest', 'PHPUnit', 'Apache JMeter', 'Git',
   ],
 }
+
+// ─── Certifications & Courses ───────────────────
+// kind: 'cert' | 'course'
+export const certifications = [
+  {
+    id: 'supervised-ml',
+    kind: 'course',
+    name: 'Supervised Machine Learning: Regression and Classification',
+    issuer: 'DeepLearning.AI & Stanford Online',
+    issuerShort: 'DL',
+    date: 'Sep 2026',
+    credentialId: '9JSA33UD817T',
+    link: 'https://www.coursera.org/account/accomplishments/verify/9JSA33UD817T',
+    skills: ['Machine Learning', 'Python', 'NumPy', 'Scikit-learn', 'Regression', 'Classification'],
+  },
+  {
+    id: 'intro-genai',
+    kind: 'course',
+    name: 'Introduction to Generative AI',
+    issuer: 'Google Cloud',
+    issuerShort: 'GC',
+    date: 'Sep 2026',
+    credentialId: 'XG2B2EO2HZXC',
+    link: 'https://www.coursera.org/account/accomplishments/verify/XG2B2EO2HZXC',
+    skills: ['Generative AI', 'Deep Learning', 'AI Literacy'],
+  },
+]
