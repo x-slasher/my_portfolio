@@ -7,7 +7,8 @@ const NAV_ITEMS = [
   { id: 'experience', label: 'Experience', num: '02.' },
   { id: 'projects',   label: 'Projects',   num: '03.' },
   { id: 'skills',     label: 'Skills',     num: '04.' },
-  { id: 'contact',    label: 'Contact',    num: '05.' },
+  { id: 'certifications', label: 'Certs',  num: '05.' },
+  { id: 'contact',    label: 'Contact',    num: '06.' },
 ]
 
 export default function Navbar() {
